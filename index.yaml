@@ -1,0 +1,26 @@
+apiVersion: v1
+entries:
+  crunchy-pg-cluster:
+  - apiVersion: v2
+    appVersion: 5.7.4
+    created: "2025-10-28T14:28:07.881687452+03:30"
+    description: A Helm chart for Kubernetes
+    digest: 65d2fb6352d5627be8bc995cbca0c0f24c0093301385a349e308a3e4010e0946
+    name: crunchy-pg-cluster
+    type: application
+    urls:
+    - https://m-nik.github.io/crunchydata-helm-charts/crunchy-pg-cluster-5.7.4.tgz
+    version: 5.7.4
+  crunchy-pg-operator:
+  - apiVersion: v2
+    appVersion: 5.8.3
+    created: "2025-10-28T14:28:07.890537235+03:30"
+    description: Installer for PGO, the open source Postgres Operator from Crunchy
+      Data
+    digest: 6c4016446d7e5a4bc244130cb803f9786fa2d931c4fbd51a0cbc8abeb34e1576
+    name: crunchy-pg-operator
+    type: application
+    urls:
+    - https://m-nik.github.io/crunchydata-helm-charts/crunchy-pg-operator-5.8.3.tgz
+    version: 5.8.3
+generated: "2025-10-28T14:28:07.881039653+03:30"
